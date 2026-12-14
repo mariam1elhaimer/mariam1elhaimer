@@ -9,12 +9,11 @@
 
 ### À propos de moi
 
-* **Full-Stack :** je construis des applications web avec **Java Spring Boot**, **Laravel** et **React**.
+* **Full-Stack :** je construis des applications web avec **Java Spring Boot** et **Angular**.
 * **Formation :** **YouCode | UM6P** (école-entreprise de 2 ans) + Licence SITD à la FST Settat.
 * **Expérience :** stages chez **OCP** (Django + React) et **Maya Digital** (Laravel, React, TypeScript, Docker).
 * **Certifiée :** ServiceNow Certified System Administrator (CSA), 2026.
 * **Langues :** arabe (langue maternelle), français et anglais (intermédiaire avancé).
-* **Je cherche :** un poste de développeuse Full Stack / Backend Java.
 
 ### Compétences
 

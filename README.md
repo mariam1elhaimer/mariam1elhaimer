@@ -1,7 +1,7 @@
 # Salut, je suis Mariam
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+%2B+Spring+Boot+Enthusiast;Laravel+%26+React+Builder;Open+to+Work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+%2B+Spring+Boot;Laravel+%26+React+Builder;Open+to+Work" alt="Typing SVG" />
 </div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mariam%20Elhaimer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariam-elhaimer/)
